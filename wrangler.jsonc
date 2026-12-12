@@ -1,0 +1,10 @@
+
+{
+  "name": "universal-2d-bot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  }
+}
