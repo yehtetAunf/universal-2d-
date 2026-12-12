@@ -1,4 +1,4 @@
-# Universal 2D Starter V1
+#  Universal 2D Starter V1
 
 Mobile-first static prototype for Cloudflare Pages + GitHub.
 
